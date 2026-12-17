@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="cp-1.css">
-    <title>DANDELION</title>
+    <title>Ferrian / Dawn</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,13 +63,18 @@
 
         <div class="subpage active" id="backstory">
 
-            <div class="link">
-                <p><a href="index.html">[ 背景設定可至設定頁面 ]</a></p>
-            </div>
             
             <div class="cardall">
             
+            <div class="card-Yoland" onclick="window.location.assign('/index.html')">
             
+              <div class="card-t">
+                <h4 style="font-family: Chiron Sung HK, serif; font-size: 15px;">[ 設定 ]</h4>
+                <i style="font-family: Dancing Script, cursive; font-size: 50px;">Backstory</i>
+              </div>
+            </div>
+            
+
             <div class="card-Yoland" onclick="document.getElementById('Ferrian').showModal()">
               
               <div class="card-t">
@@ -89,6 +94,8 @@
             </div>
 
             </div>
+
+            
 
             <dialog data-group="backstory" id="Ferrian" style="width: 800px;">
             <div class="lightbox-content-character">
@@ -243,35 +250,44 @@
               <div class="timeline">
               <div class="stepper-container">
         
-              <div class="step active" data-target="event1">
+              <div class="step active" data-target="event-1">
                 <div class="step-circle"></div>
-                <div class="step-label">前期</div>
+                <div class="step-label">待補</div>
               </div>
       
               <div class="step-line"></div>
 
-              <div class="step active" data-target="event1943">
+              <div class="step active" data-target="event-2">
                 <div class="step-circle"></div>
-                <div class="step-label">中期</div>
+                <div class="step-label">待補</div>
               </div>
       
               <div class="step-line"></div>
 
-              <div class="step active" data-target="event1950">
+              <div class="step active" data-target="event-3">
                 <div class="step-circle"></div>
-                <div class="step-label">後期</div>
+                <div class="step-label">待補</div>
               </div>
+
+              <div class="step-line"></div>
+
+              <div class="step active" data-target="event-4">
+                <div class="step-circle"></div>
+                <div class="step-label">待補</div>
+              </div>
+
+              </div>  
               </div>  
             </div>
               
           
                 
-            </div>
+            
             
             
             <div class="link">
               <div>
-                <h2 style="font-size: 100px;">Record</h2>
+                <h2>Record</h2>
                 <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">記錄</h4>
               </div>
                 
@@ -318,45 +334,11 @@
                 
               <div class="carousel">
               <div class="carousel-track">
-                <div class="carousel-slide">
+                <!--<div class="carousel-slide">
                   <img src="img/cp-1/1.jpg"  />
                   <p>逆轉蛋｜旅人</p>
-                </div>
-                <div class="carousel-slide">
-                  <img src="img/cp-1/2.png" />
-                  <p>逆轉蛋｜吐司</p>
-                </div>
-                <div class="carousel-slide">
-                  <img src="img/cp-1/3.jpg"  />
-                  <p>逆轉蛋｜Efu</p>
-                </div>
-                <div class="carousel-slide">
-                  <img src="img/cp-1/4.png"  />
-                  <p>逆轉蛋｜旅人</p>
-                </div>
-                <div class="carousel-slide">
-                  <img src="img/cp-1/5.png"  />
-                  <p>贈圖｜凜殤</p>
-                </div>
-                <div class="carousel-slide">
-                  <img src="img/cp-1/6.png"  />
-                  <p>委託｜傾子</p>
-                </div>
-                <div class="carousel-slide">
-                  <img src="img/cp-1/7.png"  />
-                  <p>委託｜傾子</p>
-                </div>
-                
-                <div class="carousel-slide">
-                  <img src="img/cp-1/9.png"  />
-                  <p>逆轉蛋｜鶴</p>
-                </div>
-                <div class="carousel-slide">
-                  <img src="img/cp-1/10.png"  />
-                  <p>贈圖｜捲餅</p>
-                </div>
-                
-                
+                </div>-->
+              
               </div>
 
                 <button class="carousel-btn prev" id="prevBtn" aria-label="上一張">&#10094;</button>
@@ -525,40 +507,17 @@
         
         <div class="subpage" id="backstory-1">
           
-
-          <div class="intro">
-              <details>
-              <summary><img src="img/Mutant.png"><b>背景簡介</b>
-              </summary>
-              <p>醫院的研究人員發現一種特殊細胞，具有自癒能力，其復原本質更接近退化。<br>
-                管理研究的醫院私下與當地修道院合作，修道院透過崇拜痛苦、洗腦等方式控制信徒，提供院方實驗對象，其中也包含道恩。<br>
-              <br>在1951年，道恩繼承了細胞的能力，但這種退化轉移到人體後，不只影響肉體，也影響到時間與空間。<br>
-              為了隨時掌控道恩的情況，醫院院長收養了道恩到至今。</p>
-              </details>
-
-              <details>
-              <summary><img src="img/Brain.png"><b>細胞對道恩造成的影響</b>
-              </summary>
-              <p>停留在16歲的樣貌。</p>
-              <p>當她受到死傷，時間會退回到她尚存活的時候。（基本是退回約24小時）。</p>
-              <p>在多次死亡後，她的意識可能遊走到自己死亡過的時間點，並稱之為幻覺。</p>
-              <p>隨著死亡次數增加，也影響到他人的記憶，較少接觸道恩的人員更容易忘記她。</p>
-              <p>隨著死亡次數增加，她的面孔無法被拍下或錄影，會看到模糊或扭曲的樣子。</p>
-              </details>
-
-              <details>
-              <summary><img src="img/Church.png"><b>研究人員對道恩的控制</b>
-              </summary>
-              <p>嚴密的監視，掌控她的生活和任何隱私，大多數資料是用文字或錄音紀錄。</p>
-              <p>讓道恩固定服用藥物，使她記憶力退化或控制時間回朔的程度。</p>
-              <p>家人的干涉使她相信自己是修道學院的一名女學生，卻不記得自己不死的事情。</p>
-              </details>
-            
-          </div> 
           
           <div class="cardall">
             
+            <div class="card-Yoland" onclick="document.getElementById('bg-1').showModal()">
             
+              <div class="card-t">
+                <h4 style="font-family: Chiron Sung HK, serif; font-size: 15px;">[ 設定 ]</h4>
+                <i style="font-family: Dancing Script, cursive; font-size: 50px;">Backstory</i>
+              </div>
+            </div>
+
             <div class="card-Yoland" onclick="document.getElementById('Ferrian-1').showModal()">
               
               <div class="card-t">
@@ -578,6 +537,64 @@
             </div>
 
             </div>
+
+            <dialog data-group="backstory-1" id="bg-1" style="width: 800px;">
+            <div class="lightbox-content-character">
+             
+              <div class="link">
+                <div>
+                  <h2>Backstory</h2>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">設定</h4>
+                  
+                </div>
+                
+                <p></p>
+              </div>
+                
+              
+
+                  <details>
+                    <summary><b>背景簡介</b>
+                    </summary>
+                    <p>醫院的研究人員發現一種特殊細胞，具有自癒能力，其復原本質更接近退化。<br>
+                管理研究的醫院私下與當地修道院合作，修道院透過崇拜痛苦、洗腦等方式控制信徒，提供院方實驗對象，其中也包含道恩。<br>
+              <br>在1951年，道恩繼承了細胞的能力，但這種退化轉移到人體後，不只影響肉體，也影響到時間與空間。<br>
+              為了隨時掌控道恩的情況，醫院院長收養了道恩到至今。</p>
+                  </details>
+
+                  <details>
+                    <summary><b>細胞對道恩造成的影響</b>
+                    </summary>
+                    <p>停留在16歲的樣貌。</p>
+              <p>當她受到死傷，時間會退回到她尚存活的時候。（基本是退回約24小時）。</p>
+              <p>在多次死亡後，她的意識可能遊走到自己死亡過的時間點，並稱之為幻覺。</p>
+              <p>隨著死亡次數增加，也影響到他人的記憶，較少接觸道恩的人員更容易忘記她。</p>
+              <p>隨著死亡次數增加，她的面孔無法被拍下或錄影，會看到模糊或扭曲的樣子。</p>
+                  </details>
+
+                  <details>
+                  <summary><b>研究人員對道恩的控制</b>
+                  </summary>
+
+                  <p><p>嚴密的監視，掌控她的生活和任何隱私，大多數資料是用文字或錄音紀錄。</p>
+              <p>讓道恩固定服用藥物，使她記憶力退化或控制時間回朔的程度。</p>
+              <p>家人的干涉使她相信自己是修道學院的一名女學生，卻不記得自己不死的事情。</p></p>
+                  
+                  </details>
+
+                  
+                 
+              
+
+              <div class="lightbox-nav">
+                <button type="button" class="prev-dialog">❮ 上一個</button>
+                <button type="button" class="close-dialog">✕ 關閉</button>
+                <button type="button" class="next-dialog">下一個 ❯</button>
+              </div>
+               
+            </div>
+            
+            </dialog>
 
             <dialog data-group="backstory-1" id="Ferrian-1" style="width: 800px;">
             <div class="lightbox-content-character">
@@ -731,24 +748,32 @@
               <div class="timeline">
               <div class="stepper-container">
         
-              <div class="step active" data-target="event1">
+              <div class="step active" data-target="event-D1">
                 <div class="step-circle"></div>
-                <div class="step-label">前期</div>
+                <div class="step-label">待補</div>
               </div>
       
               <div class="step-line"></div>
 
-              <div class="step active" data-target="event1943">
+              <div class="step active" data-target="event-D2">
                 <div class="step-circle"></div>
-                <div class="step-label">中期</div>
+                <div class="step-label">待補</div>
               </div>
       
               <div class="step-line"></div>
 
-              <div class="step active" data-target="event1950">
+              <div class="step active" data-target="event-D3">
                 <div class="step-circle"></div>
-                <div class="step-label">後期</div>
+                <div class="step-label">待補</div>
               </div>
+
+              <div class="step-line"></div>
+
+              <div class="step active" data-target="event-D4">
+                <div class="step-circle"></div>
+                <div class="step-label">待補</div>
+              </div>
+
               </div>  
             </div>
               
@@ -760,12 +785,10 @@
 
           <div class="link">
               <div>
-                <h2 style="font-size: 100px;">Record</h2>
+                <h2>Record</h2>
                 <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">記錄</h4>
               </div>
-              
-              
-            </div>
+          </div>
 
             <div class="project-all-1">
 
@@ -808,24 +831,10 @@
                 
               <div class="carousel">
               <div class="carousel-track">
-                <div class="carousel-slide">
+                <!--<div class="carousel-slide">
                   <img src="img/cp-1/1.jpg"  />
                   <p>逆轉蛋｜旅人</p>
-                </div>
-                <div class="carousel-slide">
-                  <img src="img/cp-1/2.png" />
-                  <p>逆轉蛋｜吐司</p>
-                </div>
-                <div class="carousel-slide">
-                  <img src="img/cp-1/3.jpg"  />
-                  <p>逆轉蛋｜Efu</p>
-                </div>
-                <div class="carousel-slide">
-                  <img src="img/cp-1/4.png"  />
-                  <p>逆轉蛋｜旅人</p>
-                </div>
-                
-                
+                </div>-->
                 
               </div>
 
@@ -949,39 +958,18 @@
         <div class="subpage" id="backstory-2">
           
 
-          <div class="intro">
-              <details>
-              <summary><img src="img/Virus.png"><b>背景簡介</b>
-              </summary>
-              <p>某日，世界爆發病毒感染，多數人變成了喪屍，倖存的人類只能盡力求生。<br>
-              基本上感染者分為一般型及突變型。</p>
-              </details>
-
-              <details>
-              <summary><img src="img/DNA.png"><b>關於一般感染者</b>
-              </summary>
-              <p>通稱喪屍。視力不佳，聽力較敏銳，弱點為頭部。<br>
-              行動速度依患者身軀的損毀或體型而定，損傷和腐爛無法恢復。雖然喪屍身軀脆弱，但數量一多也會變得棘手。</p>
-              
-              </details>
-
-              <details>
-              <summary><img src="img/DNA.png"><b>關於突變型</b>
-              </summary>
-              <p>故事初期突變型還未被發現。</p>
-
-              <p>此類型的感染者保有自我意識，但是是極少數，突變原因不明。</p>
-              <p>單純破壞頭部無效，只能進行焚燒才能死亡。</p>
-              <p>突變型可透過進食人類和感染者進行修復，外表與一般人無異，極可能混入倖存者當中。</p>
-              <p>若突變型吃下同類，會進化到人類更難以壓制的程度。</p>
-              
-              </details>
-            
-          </div> 
-
           <div class="cardall">
             
+            <div class="card-Yoland" onclick="document.getElementById('bg-2').showModal()">
             
+              <div class="card-t">
+                <h4 style="font-family: Chiron Sung HK, serif; font-size: 15px;">[ 設定 ]</h4>
+                <i style="font-family: Dancing Script, cursive; font-size: 50px;">Backstory</i>
+              </div>
+            </div>
+
+            
+
             <div class="card-Yoland" onclick="document.getElementById('Ferrian-2').showModal()">
               
               <div class="card-t">
@@ -1001,6 +989,62 @@
             </div>
 
           </div>
+
+            <dialog data-group="backstory-2" id="bg-2" style="width: 800px;">
+            <div class="lightbox-content-character">
+             
+              <div class="link">
+                <div>
+                  <h2>Backstory</h2>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">設定</h4>
+                  
+                </div>
+                
+                <p></p>
+              </div>
+                
+              
+
+                  <details>
+                    <summary><b>背景簡介</b>
+                    </summary>
+                    <p>某日，世界爆發病毒感染，多數人變成了喪屍，倖存的人類只能盡力求生。<br>
+                    基本上感染者分為一般型及突變型。</p>
+                  </details>
+
+                  <details>
+                    <summary><b>關於一般感染者</b>
+                    </summary>
+                    <p>通稱喪屍。視力不佳，聽力較敏銳，弱點為頭部。<br>
+                    行動速度依患者身軀的損毀或體型而定，損傷和腐爛無法恢復。雖然喪屍身軀脆弱，但數量一多也會變得棘手。</p>
+                  </details>
+
+                  <details>
+                  <summary><b>關於突變型</b>
+                  </summary>
+
+                  <p>故事初期突變型還未被發現。</p>
+
+              <p>此類型的感染者保有自我意識，但是是極少數，突變原因不明。</p>
+              <p>單純破壞頭部無效，只能進行焚燒才能死亡。</p>
+              <p>突變型可透過進食人類和感染者進行修復，外表與一般人無異，極可能混入倖存者當中。</p>
+              <p>若突變型吃下同類，會進化到人類更難以壓制的程度。</p>
+                  
+                  </details>
+
+                  
+                 
+              
+
+              <div class="lightbox-nav">
+                <button type="button" class="prev-dialog">❮ 上一個</button>
+                <button type="button" class="close-dialog">✕ 關閉</button>
+                <button type="button" class="next-dialog">下一個 ❯</button>
+              </div>
+               
+            </div>
+            
+            </dialog>
 
             <dialog data-group="backstory-2" id="Ferrian-2" style="width: 800px;">
             <div class="lightbox-content-character">
@@ -1158,24 +1202,32 @@
               <div class="timeline">
               <div class="stepper-container">
         
-              <div class="step active" data-target="event1937">
+              <div class="step active" data-target="event-Z1">
                 <div class="step-circle"></div>
                 <div class="step-label">初見</div>
               </div>
       
               <div class="step-line"></div>
 
-              <div class="step active" data-target="event8">
+              <div class="step active" data-target="event-Z2">
                 <div class="step-circle"></div>
                 <div class="step-label">相處</div>
               </div>
       
               <div class="step-line"></div>
 
-              <div class="step active" data-target="event9">
+              <div class="step active" data-target="event-Z3">
                 <div class="step-circle"></div>
                 <div class="step-label">意外</div>
               </div>
+
+              <div class="step-line"></div>
+
+              <div class="step active" data-target="event-Z4">
+                <div class="step-circle"></div>
+                <div class="step-label">待補</div>
+              </div>
+
               </div>  
             </div>
               
@@ -1183,10 +1235,16 @@
             </div>
 
             <div class="text">
-              <div class="event active" id="event1937">
+              <div class="event active" id="event-Z1">
                 <div class="event-t">
-                  <h1>初見</h1><b>[ 01 ]</b>
-                  <br>
+
+                  <div class="link">
+                    <div>
+                    <h2>Story</h2>
+                    <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">初見</h4>
+                  </div>
+           
+                  </div>
                   
                 </div>
                 <div class="event-t2">
@@ -1224,12 +1282,17 @@
             </div>
 
             <div class="text">
-              <div class="event active" id="event8">
+              <div class="event active" id="event-Z2">
+                
                 <div class="event-t">
-                  <h1>相處</h1><b>[ 02 ]</b>
-                  <br>
-                  
+                  <div class="link">
+                    <div>
+                    <h2>Story</h2>
+                    <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">相處</h4>
+                    </div>
+                  </div>
                 </div>
+                
                 <div class="event-t2">
 
                   <details>
@@ -1264,16 +1327,22 @@
 
                     
                 </div>  
+              
               </div>
             </div>
 
             <div class="text">
-              <div class="event active" id="event9">
+              <div class="event active" id="event-Z3">
                 <div class="event-t">
-                  <h1>意外</h1><b>[ 03 ]</b>
-                  <br>
+                  <div class="link">
+                    <div>
+                    <h2>Story</h2>
+                    <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">意外</h4>
+                  </div>
                   
+                  </div>
                 </div>
+
                 <div class="event-t2">
 
                   <details>
@@ -1296,6 +1365,7 @@
 
   
                 </div>  
+
               </div>
             </div>
 
@@ -1303,11 +1373,10 @@
 
           <div class="link">
               <div>
-                <h2 style="font-size: 100px;">Record</h2>
+                <h2>Record</h2>
                 <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">記錄</h4>
               </div>
-              
-              
+           
             </div>
 
             <div class="project-all-2">
@@ -1352,21 +1421,10 @@
               <div class="carousel">
               <div class="carousel-track">
                 <div class="carousel-slide">
-                  <img src="img/cp-1/1.jpg"  />
-                  <p>逆轉蛋｜旅人</p>
+                  <!--<img src="img/cp-1/8.jpg"/>
+                  <p>待補</p>-->
                 </div>
-                <div class="carousel-slide">
-                  <img src="img/cp-1/2.png" />
-                  <p>逆轉蛋｜吐司</p>
-                </div>
-                <div class="carousel-slide">
-                  <img src="img/cp-1/3.jpg"  />
-                  <p>逆轉蛋｜Efu</p>
-                </div>
-                <div class="carousel-slide">
-                  <img src="img/cp-1/4.png"  />
-                  <p>逆轉蛋｜旅人</p>
-                </div>
+                
                 
                 
                 
@@ -1423,7 +1481,7 @@
               <div class="link">
                 <div>
                   <h2>Gallery</h2>
-                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">相簿</h4>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">收藏相簿</h4>
                   
                 </div>
                 
@@ -1462,7 +1520,7 @@
               <div class="link">
                 <div>
                   <h2>Article</h2>
-                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">文章</h4>
+                  <h4 style="font-family: Chiron Sung HK, serif; font-size: 20px; color: #fff;">收藏文章</h4>
                   
                 </div>
                 

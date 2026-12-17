@@ -744,6 +744,21 @@ details p{
 
 .link h2 {
     margin-top: 10px;
+    font-size: clamp(3rem, 12vw, 4rem);
+}
+
+.heading link h2{
+    margin-top: 10px;
+    font-size: clamp(3rem, 12vw, 6.25rem);
+}
+
+.lightbox-content h2 {
+    margin-top: 10px;
+    font-size: clamp(3rem, 12vw, 6.25rem);
+}
+
+.lightbox-content-character h2 {
+    margin-top: 10px;
     font-size: clamp(3rem, 12vw, 6.25rem);
 }
 
@@ -851,16 +866,7 @@ a:active {
     }
 }
 
-/*@media (max-width: 768px) {
-    .lightbox-card-character {
-        display: flex !important;
-        flex-direction: column !important;
-    }
 
-    .lightbox-card-character > div {
-        width: 100%;
-    }
-}*/
 
 @media (max-width: 768px) {
     .project-all  {

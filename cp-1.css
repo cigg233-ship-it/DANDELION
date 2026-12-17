@@ -161,12 +161,12 @@ input[type="reset"] {
     flex-direction: column;
     align-items: center;
     
-    gap: 20px;
+    
     
     background-blend-mode: multiply;
     background-image: url(img/bg-6.png);
      
-    padding: 20px 0px 20px 0px;
+    padding: 20px 0px 10px 0px;
     background-position: bottom;
     background-size: cover;
 }
@@ -247,7 +247,6 @@ main > section.active {
 .timeline {
     height: auto;
     padding: 20px;
-    margin-bottom: 20px;
 }
 
 .stepper-container {
@@ -563,13 +562,15 @@ details p{
 .cardall {
     
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     cursor: pointer;
     gap: 0px 0px;
     margin:20px 20px 20px 0px;
     width: 100%;
     
 }
+
+
 
 .card-Yoland{
     
@@ -786,8 +787,24 @@ a:active {
 
 .link h2 {
     margin-top: 10px;
+    font-size: clamp(2rem, 12vw, 4rem);
+}
+
+.heading link h2{
+    margin-top: 10px;
     font-size: clamp(3rem, 12vw, 6.25rem);
 }
+
+.lightbox-content h2 {
+    margin-top: 10px;
+    font-size: clamp(3rem, 12vw, 6.25rem);
+}
+
+.lightbox-content-character h2 {
+    margin-top: 10px;
+    font-size: clamp(3rem, 12vw, 6.25rem);
+}
+
 
 .flip {
     display: flex;
