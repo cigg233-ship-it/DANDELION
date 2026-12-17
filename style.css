@@ -21,14 +21,19 @@
 }
 
 body {
+    
     margin: 0;
     
     background-size: cover;
-    background-color: #c4c4c4;           /* 底層顏色 */
-    background-image: url(img/black_00041.jpg) ;
-    background-blend-mode: luminosity;     /* 混合模式：例如正片疊底 */
-    
+    background-color: #151413;
+    background-image: url(img/bg-3-2.jpg) ;
+    background-blend-mode: color-dodge;     /* 混合模式：例如正片疊底 */
+    background-size: cover;       /* 等比例鋪滿，必要時裁切 */
     background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* 固定在視窗 */
+
+
 }
 
 main {
@@ -161,13 +166,11 @@ input[type="reset"] {
     gap: 20px;
     
     background-blend-mode: multiply;
-    background-image: url(img/30.jpg);
-    background-color: #353535;           /* 底層顏色 */
-
-      /* 混合模式：例如正片疊底 */
-    background-position: center;
-    background-size: cover;
+    background-image: url(img/bg-6.png);
+     
     padding: 20px 0px 20px 0px;
+    background-position: bottom;
+    background-size: cover;
 }
 
 .heading h1 {
@@ -451,6 +454,9 @@ dialog img {
     background-image: url(img/white_00051.jpg) ;
     background-blend-mode: multiply;
     background-position: center;
+    
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
 }
 
 .lightbox-content p {
@@ -465,7 +471,7 @@ dialog img {
 
 summary { 
     border-bottom:solid 1px #444444 ;
-    padding-bottom:10px ;
+    padding-bottom:5px ;
     display: flex;
     justify-content: space-between;
     list-style: none;
@@ -586,7 +592,7 @@ details p{
     transform: translateY(-10px) !important;
     
     background-color: #cd1c1c;           /* 底層顏色 */
-    background-image: url(img/black_00041.jpg);
+    /*background-image: url(img/black_00041.jpg);*/
     background-blend-mode: multiply;     /* 混合模式：例如正片疊底 */
     background-position: center;
     background-size: cover;
@@ -625,6 +631,8 @@ details p{
     background-blend-mode: multiply;
     background-position: center;
     
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
 }
 
 .lightbox-content-character details b{
@@ -735,7 +743,7 @@ details p{
 }
 
 .link h2 {
-   
+    margin-top: 10px;
     font-size: clamp(3rem, 12vw, 6.25rem);
 }
 
